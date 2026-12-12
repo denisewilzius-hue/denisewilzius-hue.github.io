@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "de.denisewilzius.maschenprobe",
+      "sha256_cert_fingerprints": [
+        "13:99:B5:E4:F1:4B:C5:14:71:77:9F:B0:AD:2B:E9:33:91:E0:1B:6E:E5:1D:4E:7D:41:AC:3F:9C:C2:95:CA:5E",
+        "4D:1C:A1:2A:35:75:79:B1:31:CD:15:0D:12:D5:34:FE:D8:3C:EE:8D:81:EB:05:9D:D3:9D:4B:14:7E:64:ED:83"
+      ]
+    }
+  }
+]
